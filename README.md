@@ -1,8 +1,8 @@
-📊 Effect of Alloy Composition on Tensile Strength
+Effect of Alloy Composition on Tensile Strength
 
 This project explores the relationship between alloying elements and the tensile strength of low-alloy steel using Python’s data analysis and visualization libraries.
 
-🔧 Tech Stack:
+Tech Stack:
 Python
 NumPy
 Pandas
@@ -25,12 +25,12 @@ Added regression lines with R² values.
 Used plt.savefig to store plots locally.
 Applied bbox_inches="tight" for improved captions.
 
-📈 Key Insight
+Key Insight
 
 Certain alloying elements have a significant impact on tensile strength.
 Visualization highlights positive/negative correlations clearly.
 
-🚀 Next Steps:
+Next Steps:
 Apply advanced ML models to predict tensile strength.
 Extend dataset for more alloys.
 
